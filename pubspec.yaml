@@ -1,0 +1,31 @@
+name: smoothphone_ai
+description: SmoothPhone AI - Smart Performance Optimizer. Reads real device metrics, gives honest guidance.
+publish_to: "none"
+version: 1.1.0+2
+
+environment:
+  sdk: ">=3.6.0 <4.0.0"
+  flutter: ">=3.27.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+  provider: ^6.1.2
+  fl_chart: ^0.69.0
+  # Lịch sử, bộ đếm lượt dùng miễn phí (chỉ dữ liệu hiển thị, KHÔNG dùng để quyết định quyền Premium).
+  shared_preferences: ^2.3.2
+  # Thanh toán trong ứng dụng: Google Play Billing (Android) và StoreKit (iOS).
+  in_app_purchase: ^3.2.0
+  # Cần để đọc thông tin riêng của Google Play (trạng thái tự gia hạn). Phiên bản do in_app_purchase quyết định.
+  in_app_purchase_android: any
+  # Mở trang quản lý thuê bao của cửa hàng và liên kết điều khoản/chính sách.
+  url_launcher: ^6.3.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true
